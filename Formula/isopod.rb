@@ -9,10 +9,10 @@
 class Isopod < Formula
   desc "Disposable, isolated IDE containers that keep AI agents off your host"
   homepage "https://github.com/jonathanmcsweet/isopod"
-  url "https://github.com/jonathanmcsweet/isopod/archive/refs/tags/v3.17.1.tar.gz"
+  url "https://github.com/jonathanmcsweet/isopod/archive/refs/tags/v3.17.2.tar.gz"
   # Placeholder until v0.3.0 is tagged & pushed — replace with the real digest
   # (see RELEASING.md). Until then, install with `--HEAD`.
-  sha256 "1026ddfcb76b29349329ee9d7d53a53d0f107604035ffbc83b2743e60be8aae2"
+  sha256 "8597e5f64cfc0ee35857bd8538e4628c1215ddb51bc5fbcd63b897fe06dec64f"
   license "Apache-2.0"
   head "https://github.com/jonathanmcsweet/isopod.git", branch: "master"
 
